@@ -1,0 +1,19 @@
+{
+  "title": "Team Float: Life Preserver Delivery Drone",
+  "date": "2026-09",
+  "status": "In progress",
+  "summary": "Senior design project for a drone that flies a life preserver out to a person in the water.",
+  "tags": [
+    "Drones",
+    "Flight controller",
+    "Linux",
+    "Project management"
+  ],
+  "featured": true,
+  "role": "Feasibility studies, progress tracking, flight controller bring-up",
+  "team": "Five-person senior design team",
+  "context": "Sacramento State senior design",
+  "links": [],
+  "cover": "cover.svg",
+  "media": []
+}

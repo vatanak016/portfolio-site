@@ -1,0 +1,29 @@
+{
+  "title": "Vision-Guided Sorting Arm",
+  "date": "2026-11",
+  "status": "Completed",
+  "summary": "A Raspberry Pi camera system that finds red, green and blue objects on a grid and tells a six-axis robot arm where to pick.",
+  "tags": [
+    "Raspberry Pi",
+    "Python",
+    "OpenCV",
+    "Robotics",
+    "I2C"
+  ],
+  "featured": true,
+  "role": "Vision subsystem, camera mount",
+  "team": "Sac State team project",
+  "context": "Fall 2026",
+  "links": [],
+  "cover": "cover.svg",
+  "media": [
+    {
+      "src": "photo-1.svg",
+      "caption": "Full arm setup with the camera bracket (replace with a photo)"
+    },
+    {
+      "src": "photo-2.svg",
+      "caption": "HSV mask output for the three colors (replace with a screenshot)"
+    }
+  ]
+}

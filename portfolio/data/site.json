@@ -1,0 +1,33 @@
+{
+  "name": "Sereyvatanak Seng",
+  "shortName": "vatanak.seng",
+  "role": "Computer Engineering",
+  "eyebrow": "// Computer Engineering · Sacramento State · May 2027",
+  "tagline": "I build embedded systems, digital logic, and robots.",
+  "intro": "Computer Engineering student at California State University, Sacramento. I work across STM32 firmware, FPGA and processor design, Raspberry Pi computer vision, and networked software.",
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/vatanak016" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/YOUR-LINKEDIN" },
+    { "label": "Email", "url": "mailto:you@example.com" },
+    { "label": "Resume", "url": "assets/resume.pdf" }
+  ],
+  "contactHeading": "Want to talk about a project or internship?",
+  "maxFeatured": 3,
+  "maxFilterTags": 10,
+  "bio": [
+    "I'm a Computer Engineering B.S. student at Sacramento State (expected May 2027, Dean's Honor List), after transferring from San Joaquin Delta College with an A.S. in Mathematics and Science.",
+    "Most of my work sits where hardware meets software: bringing up microcontrollers, writing embedded C, designing logic in Verilog, and getting cameras and sensors to drive real decisions. I like projects I can test on a bench and measure."
+  ],
+  "experience": [
+    { "when": "2026 – now", "title": "Vice President, SHPE Sacramento State", "detail": "Coordinate about 20 officers, set chapter KPIs, organize industry visits." },
+    { "when": "2026 – now", "title": "Event Coordinator, Desert Swarm Baja Racing", "detail": "Sponsor outreach and logistics; fabrication team in 2025." },
+    { "when": "2026 – now", "title": "Senior Design, Team Float", "detail": "Life preserver delivery drone (five-person team)." },
+    { "when": "2024", "title": "A.S. Mathematics and Science", "detail": "San Joaquin Delta College" }
+  ],
+  "skills": [
+    { "group": "Embedded", "items": ["STM32 / HAL", "Embedded C", "Raspberry Pi", "Arduino", "ESP32", "I2C / PWM / ADC"] },
+    { "group": "Digital design", "items": ["Verilog", "FPGA (DE10-Lite)", "Quartus", "Logisim", "ARM assembly"] },
+    { "group": "Software", "items": ["Python", "C++", "Java", "MATLAB", "OpenCV", "Linux"] },
+    { "group": "Tools", "items": ["KiCad", "PSpice / LTspice", "OrCAD", "Wireshark", "Git", "Tinkercad"] }
+  ]
+}

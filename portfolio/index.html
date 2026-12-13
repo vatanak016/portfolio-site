@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio</title>
+  <meta name="description" content="Engineering portfolio: embedded systems, digital design and robotics projects.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+
+  <main>
+    <section class="hero wrap" id="hero" aria-label="Introduction"></section>
+
+    <section class="wrap section" id="featured" aria-labelledby="featured-title">
+      <div class="section-head">
+        <span class="kicker">01</span>
+        <h2 id="featured-title">Featured work</h2>
+      </div>
+      <div class="featured-list" id="featured-list"></div>
+    </section>
+
+    <section class="wrap section" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <span class="kicker">02</span>
+        <h2 id="projects-title">All projects</h2>
+        <span class="count" id="project-count"></span>
+      </div>
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search projects…" aria-label="Search projects">
+        <div class="chips" id="tag-filter" role="group" aria-label="Filter by tag"></div>
+      </div>
+      <div class="grid" id="project-grid"></div>
+      <p class="empty" id="empty" hidden>No projects match that filter.</p>
+    </section>
+
+    <section class="wrap section" id="about" aria-labelledby="about-title">
+      <div class="section-head">
+        <span class="kicker">03</span>
+        <h2 id="about-title">About</h2>
+      </div>
+      <div class="about" id="about-body"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact"></footer>
+
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/home.js"></script>
+</body>
+</html>

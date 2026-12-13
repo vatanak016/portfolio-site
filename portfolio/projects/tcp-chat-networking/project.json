@@ -1,0 +1,16 @@
+{
+  "title": "TCP Chat and Network Tools",
+  "date": "2026-05",
+  "status": "Completed",
+  "summary": "A multi-user TCP chat server with its own protocol, plus UDP ping and file-transfer tools in Python.",
+  "tags": [
+    "Python",
+    "Networking",
+    "Linux"
+  ],
+  "featured": false,
+  "context": "Networking coursework, 2025 \u2013 2026",
+  "links": [],
+  "cover": "cover.svg",
+  "media": []
+}

@@ -1,0 +1,16 @@
+{
+  "title": "FPGA Digital Design on the DE10-Lite",
+  "date": "2025-12",
+  "status": "Completed",
+  "summary": "A series of Verilog designs on an Intel DE10-Lite board, from adders and ALUs to finite-state machines.",
+  "tags": [
+    "Verilog",
+    "FPGA",
+    "Digital design"
+  ],
+  "featured": false,
+  "context": "Coursework, Jan \u2013 Dec 2025",
+  "links": [],
+  "cover": "cover.svg",
+  "media": []
+}

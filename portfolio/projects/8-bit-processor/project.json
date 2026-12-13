@@ -1,0 +1,18 @@
+{
+  "title": "Custom 8-bit Processor",
+  "date": "2026-11",
+  "status": "Completed",
+  "summary": "An 8-bit CPU designed in Logisim, with my own Python assembler and a Fibonacci program running on it.",
+  "tags": [
+    "Computer architecture",
+    "Logisim",
+    "Python",
+    "Assembly"
+  ],
+  "featured": true,
+  "role": "Datapath design, assembler",
+  "context": "Computer architecture course, Fall 2026",
+  "links": [],
+  "cover": "cover.svg",
+  "media": []
+}

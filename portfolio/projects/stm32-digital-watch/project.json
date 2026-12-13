@@ -1,0 +1,18 @@
+{
+  "title": "STM32 Digital Watch",
+  "date": "2026-08",
+  "status": "Completed",
+  "summary": "A digital watch with an OLED display, rotary-encoder menus and an alarm, written in embedded C on an STM32.",
+  "tags": [
+    "STM32",
+    "Embedded C",
+    "I2C",
+    "PWM"
+  ],
+  "featured": false,
+  "role": "Solo project",
+  "context": "May \u2013 Aug 2026",
+  "links": [],
+  "cover": "cover.svg",
+  "media": []
+}

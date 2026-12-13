@@ -1,0 +1,10 @@
+{
+  "projects": [
+    "8-bit-processor",
+    "fpga-digital-design",
+    "stm32-digital-watch",
+    "tcp-chat-networking",
+    "team-float-drone",
+    "vision-sorting-arm"
+  ]
+}
